@@ -28,7 +28,8 @@ async def call_model(
 
     Args:
         state (State): The current state of the conversation.
-        config (RunnableConfig): Configuration for the model run.
+        runtime (Runtime[Context]): Runtime context containing the model, system
+            prompt, and other configuration.
 
     Returns:
         dict: A dictionary containing the model's response message.
