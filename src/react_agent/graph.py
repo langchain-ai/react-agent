@@ -36,10 +36,13 @@ async def call_model(
     # Initialize the model with tool binding. Change the model or add more tools here.
     model = load_chat_model(runtime.context.model).bind_tools(TOOLS)
 
-    # Format the system prompt. Customize this to change the agent's behavior.
-    system_message = runtime.context.system_prompt.format(
-        system_time=datetime.now(tz=UTC).isoformat()
-    )
+    prompt = runtime.context.system_prompt
+    system_time = datetime.now(tz=UTC).isoformat()
+    try:
+        system_message = prompt.format(system_time=system_time)
+    except (KeyError, IndexError, ValueError):
+        # Custom prompts can contain literal braces, e.g. JSON examples.
+        system_message = prompt.replace("{system_time}", system_time)
 
     # Get the model's response
     response = cast(  # type: ignore[redundant-cast]
