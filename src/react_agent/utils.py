@@ -18,10 +18,13 @@ def get_message_text(msg: BaseMessage) -> str:
 
 
 def load_chat_model(fully_specified_name: str) -> BaseChatModel:
-    """Load a chat model from a fully specified name.
+    """Load a chat model with an explicit or inferred provider.
 
     Args:
-        fully_specified_name (str): String in the format 'provider/model'.
+        fully_specified_name (str): A 'provider/model' identifier or a model name
+            recognized by LangChain.
     """
+    if "/" not in fully_specified_name:
+        return init_chat_model(fully_specified_name)
     provider, model = fully_specified_name.split("/", maxsplit=1)
     return init_chat_model(model, model_provider=provider)
