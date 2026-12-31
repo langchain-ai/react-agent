@@ -1313,7 +1313,7 @@ wheels = [
 
 [[package]]
 name = "langchain-fireworks"
-version = "1.8.2"
+version = "1.8.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -1322,9 +1322,9 @@ dependencies = [
     { name = "openai" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f8/c9/ec2d846e24890fd9aa953a8914e3efa50387a815816082f0bca726e1b32a/langchain_fireworks-1.8.2.tar.gz", hash = "sha256:a5fec42a75337f507b81ecd4c7c735472c05e5f04624d2d505fc0e1180ffa95e", size = 225939, upload-time = "2026-12-18T14:50:26.243Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9d/66/e5278dc45b4dfaa7818bddd3e4d904f510e6256c643bf1bcf94ff2616fbc/langchain_fireworks-1.8.3.tar.gz", hash = "sha256:dd7faf8c4ce4d841b5b8f99f7b91f3fe16cc0fa7b2dd5f5d9438b46553b65bbc", size = 298768, upload-time = "2026-12-21T06:56:06.585Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9a/1e/b9ef81ee88c60eac69ed915d2595d7a2b300c9521f84d9f4715072427760/langchain_fireworks-1.8.2-py3-none-any.whl", hash = "sha256:8de934139d9c7cae490db5b2553224c9e8e2bed791945e9bb69bb8e411f56bd8", size = 36698, upload-time = "2026-12-18T14:50:25.012Z" },
+    { url = "https://files.pythonhosted.org/packages/51/b7/89d082db251265092e612a903eb1ea67a56fbbfa26b4d5b5d89ef561525c/langchain_fireworks-1.8.3-py3-none-any.whl", hash = "sha256:06656d2825efa09c20c3b7e290d897d1428cc2df0f9d4f9d8639d0c47ea426ab", size = 36845, upload-time = "2026-12-21T06:56:05.585Z" },
 ]
 
 [[package]]
